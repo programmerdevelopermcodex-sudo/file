@@ -26,7 +26,8 @@ header {
     text-transform: uppercase;
     font-weight: 700;
     font-size: 1.8em;
-}
+    padding-top: 250px;
+ }
 
 .navigation a{
     color: #3a6cf4;
@@ -42,4 +43,6 @@ header {
 
 section {
     padding: 100px 200px;
+    padding-top: 100px;
+
 }
